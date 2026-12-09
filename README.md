@@ -27,7 +27,7 @@ No third-party packages are required.
 ### Linux (Ubuntu/Kali)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SSL-TLS-Certificate-Checker.git
+git clone https://github.com/Purandesh06/SSL-TLS-Certificate-Checker.git
 cd SSL-TLS-Certificate-Checker
 python3 --version
 python3 -m venv .venv
@@ -38,15 +38,13 @@ pip install -r requirements.txt
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/SSL-TLS-Certificate-Checker.git
+git clone https://github.com/Purandesh06/SSL-TLS-Certificate-Checker.git
 cd SSL-TLS-Certificate-Checker
 py -3 --version
 py -3 -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
-
-Replace `YOUR_USERNAME` with your GitHub username after publishing the repository. Since the project has no external dependencies, installing `requirements.txt` is optional but keeps the workflow consistent.
 
 ## Usage
 
@@ -79,7 +77,7 @@ python3 ssl_checker.py example.com --warning-days 14
 ### Save a JSON report
 
 ```bash
-python3 ssl_checker.py example.com --json reports/example-com.json
+python3 ssl_checker.py example.com --json output.json
 ```
 
 ### Help
@@ -90,37 +88,9 @@ python3 ssl_checker.py --help
 
 ## Example output
 
-The exact values depend on the target host and the time of the scan. Example structure:
+The exact values depend on the target host and the time of the scan.
+Check output.json to see sample Output
 
-```json
-{
-  "host": "example.com",
-  "port": 443,
-  "connection": "SUCCESS",
-  "status": "VALID",
-  "subject": {
-    "commonName": "example.com"
-  },
-  "issuer": {
-    "organizationName": "Example Certificate Authority"
-  },
-  "not_before": "Jan 01 00:00:00 2026 GMT",
-  "not_after": "Apr 01 00:00:00 2027 GMT",
-  "days_until_expiry": 113.0,
-  "subject_alternative_names": [
-    {
-      "type": "DNS",
-      "value": "example.com"
-    }
-  ],
-  "certificate_verified": true,
-  "tls_version": "TLSv1.3",
-  "cipher": {
-    "name": "TLS_AES_256_GCM_SHA384",
-    "protocol": "TLSv1.3",
-    "secret_bits": 256
-  }
-}
 ```
 
 This is illustrative output, not a live scan result or a guarantee of the target's current certificate details.
