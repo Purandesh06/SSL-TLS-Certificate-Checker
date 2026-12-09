@@ -91,8 +91,6 @@ python3 ssl_checker.py --help
 Check output.json to see sample Output
 
 
-These are local unit tests for certificate-field analysis. They do not prove that a remote host is reachable or that every possible TLS configuration is supported. For an end-to-end check, run the tool against an authorized test server.
-
 ## Security considerations
 
 1. **Certificate verification stays enabled.** The checker uses `ssl.create_default_context()` and does not disable CA-chain or hostname verification.
