@@ -88,33 +88,8 @@ python3 ssl_checker.py --help
 
 ## Example output
 
-The exact values depend on the target host and the time of the scan.
 Check output.json to see sample Output
 
-```
-
-This is illustrative output, not a live scan result or a guarantee of the target's current certificate details.
-
-## Test results
-
-Run the automated unit tests:
-
-```bash
-python3 -m unittest discover -s tests -v
-```
-
-The included tests cover:
-- A valid certificate and SAN extraction.
-- An expired certificate.
-- A certificate expiring within the warning window.
-- A certificate record with no expiration field.
-
-Expected test summary:
-
-```text
-Ran 4 tests
-OK
-```
 
 These are local unit tests for certificate-field analysis. They do not prove that a remote host is reachable or that every possible TLS configuration is supported. For an end-to-end check, run the tool against an authorized test server.
 
@@ -139,24 +114,3 @@ These are local unit tests for certificate-field analysis. They do not prove tha
 - The system trust store affects validation results and may differ across operating systems.
 - Expiration status is based on the local system clock; keep the clock synchronized.
 - Does not test HTTP security headers, application security, or web-server configuration beyond the negotiated TLS connection.
-
-## Troubleshooting
-
-**`certificate_verification` error**  
-The certificate may be expired, untrusted, incorrectly issued, or invalid for the hostname. Check the hostname and system CA store. Do not disable verification to hide the error.
-
-**`timeout` error**  
-Check network connectivity, firewall rules, target availability, and the selected port. Try a longer timeout if appropriate.
-
-**`connection_or_tls` error**  
-Confirm that the hostname resolves and that the selected port is actually serving TLS.
-
-## Project learning outcomes
-
-By completing this project, you practice:
-- Python socket programming.
-- TLS connections and certificate validation.
-- X.509 certificate fields and SANs.
-- Expiration-date calculations.
-- Error handling and JSON reporting.
-- Unit testing and responsible security tooling.
