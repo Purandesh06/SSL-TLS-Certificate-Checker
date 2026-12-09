@@ -1,0 +1,35 @@
+{
+  "host": "example.com",
+  "port": 443,
+  "checked_at": "2026-12-09T16:57:06.596754+00:00",
+  "connection": "SUCCESS",
+  "status": "VALID",
+  "subject": {
+    "commonName": "example.com"
+  },
+  "issuer": {
+    "countryName": "US",
+    "organizationName": "SSL Corporation",
+    "commonName": "Cloudflare TLS Issuing ECC CA 3"
+  },
+  "not_before": "Nov 24 23:48:34 2026 GMT",
+  "not_after": "Feb 22 23:53:08 2027 GMT",
+  "days_until_expiry": 75.29,
+  "subject_alternative_names": [
+    {
+      "type": "DNS",
+      "value": "example.com"
+    },
+    {
+      "type": "DNS",
+      "value": "*.example.com"
+    }
+  ],
+  "tls_version": "TLSv1.3",
+  "cipher": {
+    "name": "TLS_AES_256_GCM_SHA384",
+    "protocol": "TLSv1.3",
+    "secret_bits": 256
+  },
+  "certificate_verified": true
+}
