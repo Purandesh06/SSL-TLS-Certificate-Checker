@@ -1,6 +1,6 @@
 '''
 This is illustrative output, not a live scan result or a guarantee of the target's current certificate details.
-'''
+
 {
   "host": "example.com",
   "port": 443,
